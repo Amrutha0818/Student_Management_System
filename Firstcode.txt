@@ -1,0 +1,4 @@
+hello world 
+i am pusing my code into git
+now i am going to add second commit
+Into git

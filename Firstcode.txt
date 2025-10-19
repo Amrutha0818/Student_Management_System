@@ -2,3 +2,5 @@ hello world
 i am pusing my code into git
 now i am going to add second commit
 Into git
+now i am going to add theird commit but different changes 
+means directly i am commit the file into got without staging
